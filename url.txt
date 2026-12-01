@@ -1,1 +1,1 @@
-https://great-apply-anatomy-aims.trycloudflare.com
+https://api.trycloudflare.com
