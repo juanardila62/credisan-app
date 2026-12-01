@@ -1,1 +1,1 @@
-https://occurrence-rail-psp-omissions.trycloudflare.com
+https://api.trycloudflare.com
