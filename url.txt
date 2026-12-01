@@ -1,1 +1,1 @@
-https://speakers-furnished-periodically-teenage.trycloudflare.com
+https://api.trycloudflare.com
