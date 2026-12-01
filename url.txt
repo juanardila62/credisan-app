@@ -1,1 +1,1 @@
-https://environments-acknowledge-phones-educational.trycloudflare.com
+https://api.trycloudflare.com
