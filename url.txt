@@ -1,1 +1,1 @@
-https://cards-skiing-gazette-hood.trycloudflare.com
+https://api.trycloudflare.com
