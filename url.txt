@@ -1,1 +1,1 @@
-https://wonder-principles-omaha-exploring.trycloudflare.com
+https://api.trycloudflare.com
