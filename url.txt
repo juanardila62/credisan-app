@@ -1,1 +1,1 @@
-https://submit-violin-brush-laid.trycloudflare.com
+https://api.trycloudflare.com
