@@ -1,1 +1,1 @@
-https://pdf-cables-manchester-ages.trycloudflare.com
+https://api.trycloudflare.com
