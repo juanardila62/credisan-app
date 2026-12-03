@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://salary-fit-colon-mighty.trycloudflare.com
