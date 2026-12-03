@@ -1,1 +1,1 @@
-https://device-guild-avi-lately.trycloudflare.com
+https://api.trycloudflare.com
