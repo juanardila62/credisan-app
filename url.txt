@@ -1,1 +1,1 @@
-https://tomatoes-combined-directories-microwave.trycloudflare.com
+https://api.trycloudflare.com
