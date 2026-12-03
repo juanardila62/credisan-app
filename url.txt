@@ -1,1 +1,1 @@
-https://wagner-burner-toner-economic.trycloudflare.com
+https://api.trycloudflare.com
