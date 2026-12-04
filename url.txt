@@ -1,1 +1,1 @@
-https://management-comparing-specifies-subject.trycloudflare.com
+https://api.trycloudflare.com
