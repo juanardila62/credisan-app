@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://titans-sons-running-rising.trycloudflare.com
