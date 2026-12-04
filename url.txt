@@ -1,1 +1,1 @@
-https://equally-arcade-testimonials-persistent.trycloudflare.com
+https://api.trycloudflare.com
