@@ -1,1 +1,1 @@
-https://novelty-uploaded-electronics-close.trycloudflare.com
+https://api.trycloudflare.com
