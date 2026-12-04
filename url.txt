@@ -1,1 +1,1 @@
-https://fit-hours-wagon-qualities.trycloudflare.com
+https://api.trycloudflare.com
