@@ -1,1 +1,1 @@
-https://secondary-portable-ddr-clause.trycloudflare.com
+https://api.trycloudflare.com
