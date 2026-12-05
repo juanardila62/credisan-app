@@ -1,1 +1,1 @@
-https://tube-convicted-subscriptions-queens.trycloudflare.com
+https://api.trycloudflare.com
