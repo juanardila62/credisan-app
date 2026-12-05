@@ -1,1 +1,1 @@
-https://liked-unlikely-rent-passengers.trycloudflare.com
+https://api.trycloudflare.com
