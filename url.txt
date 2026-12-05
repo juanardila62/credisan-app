@@ -1,1 +1,1 @@
-https://sic-considers-dimensions-able.trycloudflare.com
+https://api.trycloudflare.com
