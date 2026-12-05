@@ -1,1 +1,1 @@
-https://sees-ventures-allan-interview.trycloudflare.com
+https://api.trycloudflare.com
