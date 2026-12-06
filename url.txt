@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://equipped-clone-twice-var.trycloudflare.com
