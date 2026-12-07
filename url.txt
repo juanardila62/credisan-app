@@ -1,1 +1,1 @@
-https://diesel-alice-informed-brush.trycloudflare.com
+https://api.trycloudflare.com
