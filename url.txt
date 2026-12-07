@@ -1,1 +1,1 @@
-https://relates-gpl-casting-kinase.trycloudflare.com
+https://api.trycloudflare.com
