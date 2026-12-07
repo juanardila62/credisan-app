@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://analysts-coal-routes-profession.trycloudflare.com
