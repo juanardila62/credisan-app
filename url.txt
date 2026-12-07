@@ -1,1 +1,1 @@
-https://stephanie-shanghai-penn-canal.trycloudflare.com
+https://api.trycloudflare.com
