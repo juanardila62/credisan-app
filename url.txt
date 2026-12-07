@@ -1,1 +1,1 @@
-https://today-varieties-plans-sleep.trycloudflare.com
+https://api.trycloudflare.com
