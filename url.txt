@@ -1,1 +1,1 @@
-https://visual-placement-expires-conflict.trycloudflare.com
+https://api.trycloudflare.com
