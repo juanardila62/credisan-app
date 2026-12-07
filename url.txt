@@ -1,1 +1,1 @@
-https://string-maiden-landscape-divided.trycloudflare.com
+https://api.trycloudflare.com
