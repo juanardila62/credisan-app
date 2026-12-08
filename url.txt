@@ -1,1 +1,1 @@
-https://peripheral-luther-exception-infectious.trycloudflare.com
+https://api.trycloudflare.com
