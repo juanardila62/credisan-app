@@ -1,1 +1,1 @@
-https://stock-patients-grants-inches.trycloudflare.com
+https://api.trycloudflare.com
