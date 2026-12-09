@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://elephant-disco-tribute-recommendations.trycloudflare.com
