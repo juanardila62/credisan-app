@@ -1,1 +1,1 @@
-https://visitors-gray-heated-marker.trycloudflare.com
+https://api.trycloudflare.com
