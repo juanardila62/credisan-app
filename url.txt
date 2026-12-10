@@ -1,1 +1,1 @@
-https://ago-following-already-poems.trycloudflare.com
+https://api.trycloudflare.com
