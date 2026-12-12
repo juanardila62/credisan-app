@@ -1,1 +1,1 @@
-https://tracks-regulations-skirts-inc.trycloudflare.com
+https://api.trycloudflare.com
