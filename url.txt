@@ -1,1 +1,1 @@
-https://realize-carriers-note-inf.trycloudflare.com
+https://api.trycloudflare.com
