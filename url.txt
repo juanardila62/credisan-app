@@ -1,1 +1,1 @@
-https://accessory-gamecube-railway-heads.trycloudflare.com
+https://api.trycloudflare.com
