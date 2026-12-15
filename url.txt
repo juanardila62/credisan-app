@@ -1,1 +1,1 @@
-https://serves-remarks-liable-gender.trycloudflare.com
+https://api.trycloudflare.com
