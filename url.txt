@@ -1,1 +1,1 @@
-https://inns-fourth-cast-grew.trycloudflare.com
+https://api.trycloudflare.com
