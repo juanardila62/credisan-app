@@ -1,1 +1,1 @@
-https://address-cube-moving-decisions.trycloudflare.com
+https://api.trycloudflare.com
