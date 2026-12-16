@@ -1,1 +1,1 @@
-https://richardson-assessment-comic-dealt.trycloudflare.com
+https://api.trycloudflare.com
