@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://nitrogen-catch-championship-voltage.trycloudflare.com
