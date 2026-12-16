@@ -1,1 +1,1 @@
-https://harmony-brad-recorded-bigger.trycloudflare.com
+https://api.trycloudflare.com
