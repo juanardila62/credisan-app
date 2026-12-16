@@ -1,1 +1,1 @@
-https://designers-checkout-project-which.trycloudflare.com
+https://api.trycloudflare.com
