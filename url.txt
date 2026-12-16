@@ -1,1 +1,1 @@
-https://managed-panels-cornell-cambridge.trycloudflare.com
+https://api.trycloudflare.com
