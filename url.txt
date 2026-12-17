@@ -1,1 +1,1 @@
-https://cruise-licence-recipe-strings.trycloudflare.com
+https://api.trycloudflare.com
