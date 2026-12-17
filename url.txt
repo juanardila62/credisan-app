@@ -1,1 +1,1 @@
-https://replacement-citation-distant-arab.trycloudflare.com
+https://api.trycloudflare.com
