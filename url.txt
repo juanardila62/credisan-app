@@ -1,1 +1,1 @@
-https://inquiry-morris-giant-trunk.trycloudflare.com
+https://api.trycloudflare.com
