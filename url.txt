@@ -1,1 +1,1 @@
-https://door-defendant-clip-automatically.trycloudflare.com
+https://api.trycloudflare.com
