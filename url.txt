@@ -1,1 +1,1 @@
-https://compatible-director-video-manitoba.trycloudflare.com
+https://api.trycloudflare.com
