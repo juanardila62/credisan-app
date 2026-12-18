@@ -1,1 +1,1 @@
-https://interference-beyond-invision-drives.trycloudflare.com
+https://api.trycloudflare.com
