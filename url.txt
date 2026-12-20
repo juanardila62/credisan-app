@@ -1,1 +1,1 @@
-https://seminars-scenes-staying-extraction.trycloudflare.com
+https://api.trycloudflare.com
