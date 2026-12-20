@@ -1,1 +1,1 @@
-https://cab-contests-uploaded-distance.trycloudflare.com
+https://api.trycloudflare.com
