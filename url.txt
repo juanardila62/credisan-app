@@ -1,1 +1,1 @@
-https://neighbors-consumer-ethics-reprints.trycloudflare.com
+https://api.trycloudflare.com
