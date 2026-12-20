@@ -1,1 +1,1 @@
-https://abstract-indicator-deserve-packaging.trycloudflare.com
+https://api.trycloudflare.com
