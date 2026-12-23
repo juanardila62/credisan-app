@@ -1,1 +1,1 @@
-https://mariah-reception-fool-dividend.trycloudflare.com
+https://api.trycloudflare.com
