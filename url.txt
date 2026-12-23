@@ -1,1 +1,1 @@
-https://apache-occasion-flush-celebration.trycloudflare.com
+https://api.trycloudflare.com
