@@ -1,1 +1,1 @@
-https://sleeps-zshops-operates-relax.trycloudflare.com
+https://api.trycloudflare.com
