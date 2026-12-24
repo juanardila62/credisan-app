@@ -1,1 +1,1 @@
-https://independent-kent-classes-seminars.trycloudflare.com
+https://api.trycloudflare.com
