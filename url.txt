@@ -1,1 +1,1 @@
-https://writer-recorder-textbooks-injection.trycloudflare.com
+https://api.trycloudflare.com
