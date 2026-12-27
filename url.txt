@@ -1,1 +1,1 @@
-https://thread-dictionaries-ends-phase.trycloudflare.com
+https://api.trycloudflare.com
