@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://washer-lexington-slight-designer.trycloudflare.com
