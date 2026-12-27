@@ -1,1 +1,1 @@
-https://instructor-powerpoint-whether-visits.trycloudflare.com
+https://api.trycloudflare.com
