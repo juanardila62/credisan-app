@@ -1,1 +1,1 @@
-https://thesis-coffee-tribe-computing.trycloudflare.com
+https://api.trycloudflare.com
