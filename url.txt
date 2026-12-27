@@ -1,1 +1,1 @@
-https://clinics-valuable-action-opera.trycloudflare.com
+https://api.trycloudflare.com
