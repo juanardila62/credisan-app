@@ -1,1 +1,1 @@
-https://raid-submissions-break-which.trycloudflare.com
+https://api.trycloudflare.com
