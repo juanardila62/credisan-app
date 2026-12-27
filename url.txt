@@ -1,1 +1,1 @@
-https://dragon-five-capitol-sand.trycloudflare.com
+https://api.trycloudflare.com
