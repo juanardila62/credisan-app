@@ -1,1 +1,1 @@
-https://into-frames-affect-findings.trycloudflare.com
+https://api.trycloudflare.com
