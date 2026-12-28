@@ -1,1 +1,1 @@
-https://explore-faster-protection-conduct.trycloudflare.com
+https://api.trycloudflare.com
