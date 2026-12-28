@@ -1,1 +1,1 @@
-https://midnight-granny-got-integrate.trycloudflare.com
+https://api.trycloudflare.com
