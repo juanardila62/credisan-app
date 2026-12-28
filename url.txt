@@ -1,1 +1,1 @@
-https://locally-capacity-skiing-adapted.trycloudflare.com
+https://api.trycloudflare.com
