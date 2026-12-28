@@ -1,1 +1,1 @@
-https://webshots-describe-bow-buffer.trycloudflare.com
+https://api.trycloudflare.com
