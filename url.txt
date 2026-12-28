@@ -1,1 +1,1 @@
-https://wiley-optional-portraits-stephen.trycloudflare.com
+https://api.trycloudflare.com
