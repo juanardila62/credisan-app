@@ -1,1 +1,1 @@
-https://seq-fighting-guidance-listing.trycloudflare.com
+https://api.trycloudflare.com
