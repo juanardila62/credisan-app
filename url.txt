@@ -1,1 +1,1 @@
-https://camping-maria-acrobat-advertisements.trycloudflare.com
+https://api.trycloudflare.com
