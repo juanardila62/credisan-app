@@ -1,1 +1,1 @@
-https://predictions-cited-nova-mainly.trycloudflare.com
+https://api.trycloudflare.com
