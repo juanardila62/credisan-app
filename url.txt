@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://drinking-carnival-sink-phoenix.trycloudflare.com
