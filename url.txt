@@ -1,1 +1,1 @@
-https://expansion-amounts-constant-convert.trycloudflare.com
+https://api.trycloudflare.com
