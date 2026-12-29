@@ -1,1 +1,1 @@
-https://clusters-drives-coated-archived.trycloudflare.com
+https://api.trycloudflare.com
