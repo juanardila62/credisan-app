@@ -1,1 +1,1 @@
-https://fleet-conditions-family-split.trycloudflare.com
+https://api.trycloudflare.com
