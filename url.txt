@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://qualify-historical-lowest-compensation.trycloudflare.com
