@@ -1,1 +1,1 @@
-https://ones-courtesy-topic-investigated.trycloudflare.com
+https://api.trycloudflare.com
