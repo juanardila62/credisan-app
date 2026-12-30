@@ -1,1 +1,1 @@
-https://charts-moderate-orleans-banners.trycloudflare.com
+https://api.trycloudflare.com
