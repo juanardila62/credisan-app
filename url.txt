@@ -1,1 +1,1 @@
-https://visiting-asia-aluminium-richards.trycloudflare.com
+https://api.trycloudflare.com
