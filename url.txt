@@ -1,1 +1,1 @@
-https://census-puts-charger-basics.trycloudflare.com
+https://api.trycloudflare.com
