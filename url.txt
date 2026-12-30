@@ -1,1 +1,1 @@
-https://mood-exactly-dozen-tour.trycloudflare.com
+https://api.trycloudflare.com
