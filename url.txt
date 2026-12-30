@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://whenever-pix-invitations-forge.trycloudflare.com
