@@ -1,1 +1,1 @@
-https://blake-compiler-evanescence-farming.trycloudflare.com
+https://api.trycloudflare.com
