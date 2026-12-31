@@ -1,1 +1,1 @@
-https://omissions-cottages-ton-limousines.trycloudflare.com
+https://api.trycloudflare.com
