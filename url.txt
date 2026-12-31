@@ -1,1 +1,1 @@
-https://oval-replication-announces-shoot.trycloudflare.com
+https://api.trycloudflare.com
