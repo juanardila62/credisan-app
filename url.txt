@@ -1,1 +1,1 @@
-https://thereof-spread-endorsed-representative.trycloudflare.com
+https://api.trycloudflare.com
