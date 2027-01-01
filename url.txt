@@ -1,1 +1,1 @@
-https://janet-shell-blogging-broadway.trycloudflare.com
+https://api.trycloudflare.com
