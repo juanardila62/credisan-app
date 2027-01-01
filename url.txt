@@ -1,1 +1,1 @@
-https://reaches-nano-operating-centers.trycloudflare.com
+https://api.trycloudflare.com
