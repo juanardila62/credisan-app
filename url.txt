@@ -1,1 +1,1 @@
-https://languages-students-buf-fibre.trycloudflare.com
+https://api.trycloudflare.com
