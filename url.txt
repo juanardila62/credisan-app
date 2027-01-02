@@ -1,1 +1,1 @@
-https://distinction-cooperative-gourmet-introducing.trycloudflare.com
+https://api.trycloudflare.com
