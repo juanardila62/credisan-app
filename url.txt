@@ -1,1 +1,1 @@
-https://origin-absorption-list-suggesting.trycloudflare.com
+https://api.trycloudflare.com
