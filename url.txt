@@ -1,1 +1,1 @@
-https://geek-ranch-nightlife-medicines.trycloudflare.com
+https://api.trycloudflare.com
